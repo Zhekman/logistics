@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,location,capacity_pallets
+1,Peterborough Hub North,Peterborough,15000
+2,Peterborough South Logistics,Peterborough,25000
+3,Fletton Quays Distribution,Peterborough,10000
+4,Orton Southgate Center,Peterborough,35000
+5,Gateway A1 Hub,Stilton,20000

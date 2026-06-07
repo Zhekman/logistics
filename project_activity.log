@@ -1,0 +1,50 @@
+2026-06-07 19:30:01,505 - AuditTool - INFO - Starting audit for logistics_peterborough.db using audit_queries.sql
+2026-06-07 19:30:01,506 - AuditTool - INFO - Executing: Audit Queries for Logistics Peterborough Database...
+2026-06-07 19:30:01,529 - AuditTool - INFO - 
+          table_name  record_count
+      dim_warehouses             5
+        dim_products           500
+       dim_suppliers            50
+      fact_inventory        550000
+warehouse_monitoring            85
+2026-06-07 19:30:01,529 - AuditTool - INFO - Executing: 2. Identify Anomalies: Negative Quantities...
+2026-06-07 19:30:01,562 - AuditTool - INFO - 
+ negative_qty_count
+               2736
+2026-06-07 19:30:01,562 - AuditTool - INFO - Executing: 3. Identify Anomalies: Invalid Dates (Out of expected range 2024-2025)...
+2026-06-07 19:30:01,605 - AuditTool - INFO - 
+      date  count
+1900-01-01    282
+2099-01-01    287
+2026-06-07 19:30:01,605 - AuditTool - INFO - Executing: 4. Identify Anomalies: Orphaned Records (Products not in dim_products)...
+2026-06-07 19:30:01,693 - AuditTool - INFO - 
+ orphan_product_count
+                 5557
+2026-06-07 19:30:01,694 - AuditTool - INFO - Executing: 5. Seasonality Check: Monthly Transaction Volume...
+2026-06-07 19:30:02,020 - AuditTool - INFO - 
+  month  transaction_count
+2024-01              32780
+2024-02              30585
+2024-03              32731
+2024-04              31989
+2024-05              32930
+2024-06              31572
+2024-07              33147
+2024-08              33165
+2024-09              31838
+2024-10              32991
+2024-11              31922
+2024-12              32934
+2025-01              33242
+2025-02              30084
+2025-03              32949
+2025-04              31997
+2025-05              32575
+2026-06-07 19:30:02,021 - AuditTool - INFO - Executing: 6. Trend/Anomaly: Warehouse Capacity Overloads (>100% utilization)...
+2026-06-07 19:30:02,023 - AuditTool - INFO - 
+      date               warehouse_name  utilized_pallets  capacity_pallets  util_pct
+2024-11-30       Peterborough Hub North             15620             15000    104.13
+2024-11-30   Fletton Quays Distribution             10401             10000    104.01
+2024-11-30       Orton Southgate Center             36131             35000    103.23
+2024-12-31 Peterborough South Logistics             25645             25000    102.58
+2026-06-07 19:30:02,024 - AuditTool - INFO - Audit complete.

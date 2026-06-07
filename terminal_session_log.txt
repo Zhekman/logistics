@@ -1,0 +1,25 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260607193144
+Username: YEVHENII\zhekm
+RunAs User: YEVHENII\zhekm
+Configuration Name: 
+Machine: YEVHENII (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -Command chcp 65001 >$null;Start-Transcript -Path "terminal_session_log.txt" -Append -Confirm:$false
+Process ID: 28864
+PSVersion: 5.1.26100.8521
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8521
+BuildVersion: 10.0.26100.8521
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is terminal_session_log.txt
+PS>$global:?
+True
+**********************
+Windows PowerShell transcript end
+End time: 20260607193144
+**********************
